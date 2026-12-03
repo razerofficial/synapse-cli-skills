@@ -1,0 +1,41 @@
+# Only skill-distributable content belongs in this repo.
+# Everything produced while developing, researching or evaluating a skill is local.
+
+# Development-stage notes and research
+docs/
+notes/
+research/
+scratch/
+*.draft.md
+TODO.local.md
+
+# Skill evaluation / iteration artifacts (skill-creator workspaces)
+*-workspace/
+evals/results/
+feedback.json
+benchmark.json
+benchmark.md
+grading.json
+timing.json
+
+# Local Claude Code state and maintainer tooling
+.claude/
+
+# Local-only overrides
+.local/
+.env
+.env.*
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never commit the CLI itself — users install it with Synapse
+*.exe
+*.log
